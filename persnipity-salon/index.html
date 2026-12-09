@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PerSNIPity Salon | Hair, colour, nails and barbering in Hebron, CT</title>
+<meta name="description" content="Hair, colour, nails and barbering for women, men and kids at 127 Main Street, Hebron, CT. See prices, pick your services and book online. Walk-ins welcome.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#F6F1EA;--ink:#2A211E;--mute:#5E5148;--line:#DDD3C6;--plum:#7A1F5C;--card:#FBF8F3}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--paper);color:var(--ink)}
+html{scroll-behavior:smooth}
+body{font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-text-size-adjust:100%}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.12}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+.ribbon{background:var(--ink);color:#F6F1EA;font-size:14px;text-align:center;padding:10px 16px;line-height:1.4}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,241,234,.96);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:72px}
+.brand{font-family:"Fraunces",serif;font-size:24px;text-decoration:none;white-space:nowrap}
+.brand small{display:block;font-family:"Hanken Grotesk",sans-serif;font-size:13px;color:var(--mute);margin-top:-2px}
+nav.links{display:flex;gap:6px}
+nav.links a{padding:12px 14px;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+nav.links a:hover{text-decoration:underline;text-underline-offset:6px}
+.actions{display:flex;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font:600 16px "Hanken Grotesk",sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:background .2s,color .2s}
+.btn:hover{background:var(--ink);color:var(--paper)}
+.btn.primary{background:var(--plum);border-color:var(--plum);color:#fff}
+.btn.primary:hover{background:#5E1646;border-color:#5E1646}
+:focus-visible{outline:3px solid var(--plum);outline-offset:3px}
+.hero{padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(40px,5.2vw,68px);margin-bottom:22px}
+.hero p.lead{font-size:19px;color:var(--mute);max-width:34em;margin-bottom:30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.rating{font-size:15px;color:var(--mute)}
+.rating strong{color:var(--ink)}
+.hero figure{aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#E6DCCF}
+.hero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.facts{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--card)}
+.facts .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.facts div{padding:26px 22px;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0;padding-left:0}
+.facts b{display:block;font:500 22px "Fraunces",serif;margin-bottom:2px}
+.facts span{font-size:15px;color:var(--mute)}
+section{padding:88px 0}
+.head{max-width:640px;margin-bottom:40px}
+.head h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:14px}
+.head p{color:var(--mute)}
+.book{background:var(--card);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.picker{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+.groups{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
+.group h3{font-size:21px;margin-bottom:8px}
+.opt{display:flex;align-items:center;gap:12px;min-height:48px;border-bottom:1px solid var(--line);cursor:pointer;padding:6px 0}
+.opt input{appearance:none;-webkit-appearance:none;width:44px;height:44px;margin:0 -8px 0 -10px;flex:none;position:relative;background:none;border:0;cursor:pointer}
+.opt input::before{content:"";position:absolute;left:11px;top:11px;width:22px;height:22px;border:1.5px solid var(--mute);border-radius:4px;background:#fff}
+.opt input:checked::before{background:var(--plum);border-color:var(--plum)}
+.opt input:checked::after{content:"";position:absolute;left:18px;top:14px;width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+.opt .n{flex:1;font-size:16px}
+.opt .p{font-weight:600;white-space:nowrap}
+.summary{position:sticky;top:96px;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:28px}
+.summary h3{font-size:24px;margin-bottom:6px}
+.summary .sel{min-height:56px;color:var(--mute);font-size:15px;margin:10px 0 18px}
+.summary .tot{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--line);padding-top:16px;margin-bottom:6px}
+.summary .tot span{color:var(--mute);font-size:15px}
+.summary .tot b{font:500 34px "Fraunces",serif}
+.summary small{display:block;color:var(--mute);font-size:13px;margin-bottom:20px}
+.summary .btn{width:100%;margin-bottom:10px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.gal figure{aspect-ratio:1/1;overflow:hidden;border-radius:6px;background:#E6DCCF}
+.gal img{width:100%;height:100%;object-fit:cover}
+.story{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.story figure{aspect-ratio:4/3;overflow:hidden;border-radius:6px}
+.story img{width:100%;height:100%;object-fit:cover}
+.story h2{font-size:clamp(32px,3.8vw,46px);margin-bottom:16px}
+.story p{color:var(--mute);margin-bottom:14px}
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.person{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:26px;display:flex;flex-direction:column}
+.person h3{font-size:23px;margin-bottom:2px}
+.person .role{font-size:15px;color:var(--plum);font-weight:600;margin-bottom:12px}
+.person p{font-size:16px;color:var(--mute)}
+.revs{display:grid;grid-template-columns:1fr 2fr;gap:20px}
+.revbox{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:30px}
+.revbox b{display:block;font:500 56px "Fraunces",serif;line-height:1}
+.revbox p{color:var(--mute);font-size:16px;margin:10px 0 18px}
+.slot{border:1.5px dashed var(--line);border-radius:6px;padding:30px;color:var(--mute);font-size:16px;display:flex;align-items:center}
+.visit{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.visit div{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:26px}
+.visit h3{font-size:21px;margin-bottom:10px}
+.visit p,.visit a{font-size:16px;color:var(--mute)}
+.visit a.big{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink)}
+.faq{max-width:760px}
+.faq details{border-bottom:1px solid var(--line);padding:4px 0}
+.faq summary{min-height:56px;display:flex;align-items:center;cursor:pointer;font:500 21px "Fraunces",serif;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font:400 26px "Hanken Grotesk",sans-serif;color:var(--plum)}
+.faq details[open] summary::after{content:"\2212"}
+.faq p{color:var(--mute);padding:0 0 18px;max-width:40em}
+.closing{background:var(--ink);color:var(--paper);text-align:center}
+.closing h2{font-size:clamp(32px,4vw,50px);margin-bottom:14px}
+.closing p{color:#CFC4B7;margin-bottom:28px}
+.closing .cta{justify-content:center;margin:0}
+.closing .btn{border-color:#F6F1EA;color:#F6F1EA}
+.closing .btn:hover{background:#F6F1EA;color:var(--ink)}
+.closing .btn.primary{background:var(--plum);border-color:var(--plum);color:#fff}
+footer{padding:36px 0;font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
+footer a{display:inline-flex;align-items:center;min-height:44px}
+.callbar{display:none}
+@media(max-width:1000px){
+ nav.links{display:none}
+ .hero .wrap,.story,.picker,.revs{grid-template-columns:1fr}
+ .hero{padding:40px 0 56px}
+ .hero figure{aspect-ratio:3/4;max-width:460px;width:100%}
+ .hero figure img{object-position:50% 50%}
+ .facts .wrap{grid-template-columns:1fr 1fr}
+ .facts div:nth-child(3){border-left:0;padding-left:0}
+ .facts div:nth-child(n+3){border-top:1px solid var(--line)}
+ .summary{position:static}
+ .team{grid-template-columns:1fr 1fr}
+ .visit{grid-template-columns:1fr 1fr}
+}
+@media(max-width:640px){
+ body{font-size:16px}
+ .wrap{padding:0 20px}
+ section{padding:60px 0}
+ .top .wrap{min-height:64px}
+ .actions .btn.ghost{display:none}
+ .actions .btn{padding:0 16px}
+ .groups,.team,.visit,.gal{grid-template-columns:1fr}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal figure:last-child{grid-column:1/-1;aspect-ratio:4/3}
+ .gal figure:last-child img{object-position:50% 0}
+ .facts .wrap{grid-template-columns:1fr}
+ .facts div{border-left:0;padding-left:0!important;border-top:1px solid var(--line)}
+ .facts div:first-child{border-top:0}
+ .cta .btn{flex:1 1 100%}
+ footer{padding-bottom:96px}
+ .callbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
+ .callbar .btn{flex:1}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="ribbon">Preview concept by King Kong E-Commerce, not the live site</div>
+
+<header class="top">
+ <div class="wrap">
+  <a class="brand" href="#top">PerSNIPity Salon<small>Hebron, CT</small></a>
+  <nav class="links" aria-label="Main">
+   <a href="#book">Prices</a><a href="#team">Stylists</a><a href="#visit">Visit</a><a href="#faq">Questions</a>
+  </nav>
+  <div class="actions">
+   <a class="btn ghost" href="tel:+18605301172">Call 860-530-1172</a>
+   <a class="btn primary" href="https://app.salonrunner.com/customer/home/persnipity/index.htm">Book online</a>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<div class="hero">
+ <div class="wrap">
+  <div>
+   <h1>Hair, colour, nails and barbering in Hebron</h1>
+   <p class="lead">A mother and daughter owned salon at 127 Main Street. Cuts for women, men and kids, colour and balayage, manicures and waxing. Walk-ins are welcome.</p>
+   <div class="cta">
+    <a class="btn primary" href="https://app.salonrunner.com/customer/home/persnipity/index.htm">Book online</a>
+    <a class="btn" href="tel:+18605301172">Call 860-530-1172</a>
+   </div>
+   <p class="rating"><strong>5.0 on Yelp</strong> from 15 reviews</p>
+  </div>
+  <figure><img src="media/p6.jpg" alt="Client with long blonde highlighted hair, side view, in front of a brick wall" width="720" height="960"></figure>
+ </div>
+</div>
+
+<div class="facts">
+ <div class="wrap">
+  <div><b>Open since July 2016</b><span>More Good Hair Days</span></div>
+  <div><b>Six stylists</b><span>Up to 40 years in the industry</span></div>
+  <div><b>Mother and daughter owned</b><span>Lisa and Suzi opened the salon together</span></div>
+  <div><b>Walk-ins welcome</b><span>Or book online any time</span></div>
+ </div>
+</div>
+
+<section class="book" id="book">
+ <div class="wrap">
+  <div class="head">
+   <h2>Pick your services, see your price, book</h2>
+   <p>These are the salon's own starting prices. Tick what you want and the total builds as you go. Final price depends on length and extras.</p>
+  </div>
+  <div class="picker">
+   <div class="groups" id="groups">
+    <div class="group"><h3>Cuts</h3>
+     <label class="opt"><input type="checkbox" data-p="32" data-n="Men's cut"><span class="n">Men's cut</span><span class="p">$32</span></label>
+     <label class="opt"><input type="checkbox" data-p="32" data-n="Kids cut (under 12)"><span class="n">Kids under 12, cut only</span><span class="p">$32</span></label>
+     <label class="opt"><input type="checkbox" data-p="40" data-n="Ladies cut"><span class="n">Ladies cut only</span><span class="p">$40</span></label>
+     <label class="opt"><input type="checkbox" data-p="55" data-n="Wash, cut and dry (short)"><span class="n">Wash, cut and dry, short</span><span class="p">$55</span></label>
+     <label class="opt"><input type="checkbox" data-p="70" data-n="Wash, cut and dry (long)"><span class="n">Wash, cut and dry, long</span><span class="p">$70</span></label>
+    </div>
+    <div class="group"><h3>Colour</h3>
+     <label class="opt"><input type="checkbox" data-p="95" data-n="Roots only"><span class="n">Roots only</span><span class="p">$95</span></label>
+     <label class="opt"><input type="checkbox" data-p="165" data-n="Partial foil highlights"><span class="n">Partial foil highlights</span><span class="p">$165</span></label>
+     <label class="opt"><input type="checkbox" data-p="225" data-n="Full foil highlights"><span class="n">Full foil highlights</span><span class="p">$225</span></label>
+     <label class="opt"><input type="checkbox" data-p="220" data-n="Balayage"><span class="n">Balayage</span><span class="p">$220+</span></label>
+     <label class="opt"><input type="checkbox" data-p="90" data-n="Glaze and style"><span class="n">Glaze and style</span><span class="p">$90</span></label>
+    </div>
+    <div class="group"><h3>Styling and treatments</h3>
+     <label class="opt"><input type="checkbox" data-p="40" data-n="Blow out (short)"><span class="n">Blow out, short hair</span><span class="p">$40</span></label>
+     <label class="opt"><input type="checkbox" data-p="55" data-n="Blow out (long)"><span class="n">Blow out, long hair</span><span class="p">$55</span></label>
+     <label class="opt"><input type="checkbox" data-p="40" data-n="Deep conditioning"><span class="n">Deep conditioning</span><span class="p">$40</span></label>
+     <label class="opt"><input type="checkbox" data-p="225" data-n="Keratin treatment"><span class="n">Keratin treatment</span><span class="p">$225</span></label>
+    </div>
+    <div class="group"><h3>Nails, waxing and barber</h3>
+     <label class="opt"><input type="checkbox" data-p="35" data-n="Manicure"><span class="n">Manicure</span><span class="p">$35</span></label>
+     <label class="opt"><input type="checkbox" data-p="60" data-n="Spa pedicure"><span class="n">Spa pedicure</span><span class="p">$60</span></label>
+     <label class="opt"><input type="checkbox" data-p="15" data-n="Brow, lip or chin wax"><span class="n">Brow, lip or chin wax</span><span class="p">$15</span></label>
+     <label class="opt"><input type="checkbox" data-p="32" data-n="Traditional barber cut"><span class="n">Traditional barber cut</span><span class="p">$32</span></label>
+     <label class="opt"><input type="checkbox" data-p="20" data-n="Beard trim with hot towel"><span class="n">Beard trim with hot towel</span><span class="p">$20</span></label>
+    </div>
+   </div>
+   <aside class="summary" aria-live="polite">
+    <h3>Your visit</h3>
+    <div class="sel" id="sel">Nothing picked yet. Tick a service to see the price.</div>
+    <div class="tot"><span>Starting total</span><b id="tot">$0</b></div>
+    <small>Starting prices from the salon's price list. The stylist confirms the final price.</small>
+    <a class="btn primary" href="https://app.salonrunner.com/customer/home/persnipity/index.htm">Book online</a>
+    <a class="btn" href="tel:+18605301172">Call 860-530-1172</a>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="head"><h2>Recent work and the salon</h2><p>Photos from the salon's own page.</p></div>
+  <div class="gal">
+   <figure><img src="media/p5.jpg" alt="Long wavy red to copper ombre hair, back view" width="864" height="1080" loading="lazy"></figure>
+   <figure><img src="media/p8.jpg" alt="A PerSNIPity stylist smiling in the teal salon" width="480" height="640" loading="lazy" style="object-position:40% 30%"></figure>
+   <figure><img src="media/p3.jpg" alt="PerSNIPity Salon shop front on Main Street, Hebron" width="435" height="377" loading="lazy"></figure>
+  </div>
+ </div>
+</section>
+
+<section class="book" style="border-top:1px solid var(--line)">
+ <div class="wrap story">
+  <figure><img src="media/p9.jpg" alt="Wooden PerSNIPity sign reading More Good Hair Days, established July 2016, above two framed newspaper articles" width="640" height="480" loading="lazy"></figure>
+  <div>
+   <h2>More good hair days</h2>
+   <p>Lisa worked as a stylist from home while raising her three kids, then opened PerSNIPity in July 2016 with her daughter Suzi.</p>
+   <p>Lisa has 40 years in the industry. Suzi has 20 and is known in the salon as the Color Whisperer.</p>
+   <a class="btn" href="#team">Meet the stylists</a>
+  </div>
+ </div>
+</section>
+
+<section id="team">
+ <div class="wrap">
+  <div class="head"><h2>Six stylists to choose from</h2><p>Pick the person whose speciality fits what you want.</p></div>
+  <div class="team">
+   <div class="person"><h3>Lisa Yopp</h3><div class="role">Stylist and co-owner</div><p>Cuts, colour and highlights. Loves perms and roller sets. 40 years in the industry.</p></div>
+   <div class="person"><h3>Suzi Stula</h3><div class="role">Stylist and co-owner</div><p>All things colour. Her nickname is the Color Whisperer. 20 years in the industry.</p></div>
+   <div class="person"><h3>Kristen Cieslowski</h3><div class="role">Salon stylist</div><p>Hair and nails: manicures, vibrant colour, highlights, balayage and cuts for women, men and children. Also waxing.</p></div>
+   <div class="person"><h3>Karina Lopez</h3><div class="role">Salon stylist</div><p>Licensed for over 17 years. Haircuts for women, men and children, plus highlights, balayage, perms and braids.</p></div>
+   <div class="person"><h3>Joeline Vasquez</h3><div class="role">Salon stylist</div><p>Licensed for over 18 years. Highlights, colour and blowouts, and cuts for the whole family. Great with kids.</p></div>
+   <div class="person"><h3>Stephanie Brown</h3><div class="role">Salon stylist</div><p>Licensed cosmetologist for 12 years. Highlighting and colour services.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="book">
+ <div class="wrap">
+  <div class="head"><h2>What clients say</h2></div>
+  <div class="revs">
+   <div class="revbox"><b>5.0</b><p>Yelp rating from 15 reviews. Ratings on any site can be bought or faked, so read the reviews themselves.</p><a class="btn" href="https://www.yelp.com/biz/persnipity-hebron">Read them on Yelp</a></div>
+   <div class="slot">Space for three real client reviews with names and dates, copied from the salon's Yelp or Google page with the owners' permission.</div>
+  </div>
+ </div>
+</section>
+
+<section id="visit">
+ <div class="wrap">
+  <div class="head"><h2>Visit the salon</h2></div>
+  <div class="visit">
+   <div><h3>Address</h3><p>127 Main Street, Suite 4<br>Hebron, Connecticut 06248</p><a class="big" href="https://www.google.com/maps/search/?api=1&amp;query=127+Main+Street+Hebron+CT+06248">Get directions</a></div>
+   <div><h3>Call</h3><p>Walk-ins are also available.</p><a class="big" href="tel:+18605301172">860-530-1172</a></div>
+   <div><h3>Email</h3><p>Replies within 48 to 72 hours.</p><a class="big" href="mailto:Crandall@PerSNIPity.com" style="word-break:break-all">Crandall@PerSNIPity.com</a></div>
+   <div><h3>Opening hours</h3><p>The salon to confirm and add its hours here.</p><a class="big" href="https://www.instagram.com/persnipitysalon/">Instagram</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="book" id="faq">
+ <div class="wrap">
+  <div class="head"><h2>Good to know</h2></div>
+  <div class="faq">
+   <details><summary>Do you take walk-ins?</summary><p>Yes. Walk-ins are available, and you can also book online.</p></details>
+   <details><summary>Can I buy a gift card?</summary><p>Yes. Gift cards can be bought online from the salon.</p></details>
+   <details><summary>Do you cut men's and kids' hair?</summary><p>Yes. The price list includes men's cuts, kids under 12, teens and traditional barber services.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="closing">
+ <div class="wrap">
+  <h2>Ready for a good hair day?</h2>
+  <p>Book online or call the salon in Hebron.</p>
+  <div class="cta">
+   <a class="btn primary" href="https://app.salonrunner.com/customer/home/persnipity/index.htm">Book online</a>
+   <a class="btn" href="tel:+18605301172">Call 860-530-1172</a>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>PerSNIPity Salon, 127 Main Street, Suite 4, Hebron, CT 06248</span>
+  <span><a href="https://www.instagram.com/persnipitysalon/">Instagram</a> &nbsp; <a href="https://www.facebook.com/persnipitysalon/">Facebook</a> &nbsp; <a href="https://www.yelp.com/biz/persnipity-hebron">Yelp</a></span>
+ </div>
+</footer>
+
+<div class="callbar"><a class="btn" href="tel:+18605301172">Call</a><a class="btn primary" href="https://app.salonrunner.com/customer/home/persnipity/index.htm">Book online</a></div>
+
+<script>
+(function(){
+ var boxes=document.querySelectorAll('#groups input'),sel=document.getElementById('sel'),tot=document.getElementById('tot');
+ function upd(){
+  var t=0,names=[];
+  boxes.forEach(function(b){if(b.checked){t+=+b.dataset.p;names.push(b.dataset.n)}});
+  tot.textContent='$'+t;
+  sel.textContent=names.length?names.join(', '):'Nothing picked yet. Tick a service to see the price.';
+ }
+ boxes.forEach(function(b){b.addEventListener('change',upd)});
+})();
+</script>
+</body>
+</html>
